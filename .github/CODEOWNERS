@@ -1,0 +1,12 @@
+# Default owner for all files
+* @rafique586
+
+# API routes — require extra review
+/app/api/ @rafique586
+
+# CI/CD pipelines — require explicit approval
+/.github/workflows/ @rafique586
+
+# Infrastructure files
+/Dockerfile @rafique586
+/docker-compose.yml @rafique586

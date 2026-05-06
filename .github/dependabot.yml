@@ -1,0 +1,29 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: "UTC"
+    groups:
+      dev-dependencies:
+        dependency-type: development
+      patch-updates:
+        update-types: [version-update:semver-patch]
+    ignore:
+      - dependency-name: next
+        update-types: [version-update:semver-major]
+    labels: [dependencies, automated]
+    commit-message:
+      prefix: "chore(deps)"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    labels: [dependencies, github-actions]
+    commit-message:
+      prefix: "chore(actions)"
